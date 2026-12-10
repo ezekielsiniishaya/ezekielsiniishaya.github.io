@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ezekiel Ishaya Sini</title>
+  <meta name="description" content="Mechatronics engineering student at FUT Minna, Nigeria. Embedded systems and full-stack web development." />
+  <style>
+    :root {
+      --ink: #10100f;
+      --muted: #5c5c57;
+      --line: #e4e2dc;
+      --bg: #faf9f6;
+      --accent: #2f6b3f;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+    header { margin-bottom: 56px; }
+    .eyebrow {
+      font: 500 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+    }
+    h1 { font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; margin: 14px 0 12px; }
+    .tagline { font-size: 19px; color: var(--muted); margin: 0; max-width: 56ch; }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 22px; font-size: 14px; }
+    nav a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+    nav a:hover { border-color: var(--ink); }
+    section { margin-top: 44px; }
+    h2 {
+      font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+      margin: 0 0 16px;
+    }
+    p { margin: 0 0 12px; max-width: 68ch; }
+    a { color: var(--ink); }
+    .projects { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+    .project { background: var(--bg); padding: 18px 20px; }
+    .project-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .project h3 { margin: 0; font-size: 16px; font-weight: 600; }
+    .project h3 a { text-decoration: none; }
+    .project h3 a:hover { text-decoration: underline; }
+    .project .tech { font: 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--muted); white-space: nowrap; }
+    .project p { margin: 6px 0 0; font-size: 15px; color: var(--muted); }
+    ul.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+    ul.plain li { padding-left: 0; }
+    .role { font-weight: 600; }
+    .when { color: var(--muted); font-size: 14px; }
+    footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    footer a { color: var(--muted); }
+    @media (max-width: 560px) {
+      .wrap { padding-top: 36px; }
+      h1 { font-size: 31px; }
+      .project .tech { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="eyebrow">Mechatronics · Software · Embedded</span>
+      <h1>Ezekiel Ishaya Sini</h1>
+      <p class="tagline">Mechatronics engineering student at FUT Minna, Nigeria. I build across the stack: embedded systems and sensors on one side, web software on the other.</p>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="https://github.com/ezekielsiniishaya">GitHub</a>
+        <a href="mailto:ezekielsiniishaya@gmail.com">Email</a>
+      </nav>
+    </header>
+
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <div class="projects">
+        <div class="project">
+          <div class="project-top">
+            <h3><a href="https://github.com/ezekielsiniishaya/Rentify-Backend">Rentify</a></h3>
+            <span class="tech">Django · React</span>
+          </div>
+          <p>Full-stack lodge booking platform for students and landlords: listings, bookings, and dashboards for both sides.</p>
+        </div>
+        <div class="project">
+          <div class="project-top">
+            <h3><a href="https://github.com/ezekielsiniishaya/Letora-PWA-Frontend">Letora</a></h3>
+            <span class="tech">React · Capacitor</span>
+          </div>
+          <p>Installable apartment-booking PWA with guest and host flows, document upload, and an Android build via Capacitor.</p>
+        </div>
+        <div class="project">
+          <div class="project-top">
+            <h3><a href="https://github.com/ezekielsiniishaya/Next-LMS">Next LMS</a></h3>
+            <span class="tech">Next.js · Prisma</span>
+          </div>
+          <p>Learning management system with role-based dashboards for students, lecturers, and admins: courses, grades, assignments, and messaging.</p>
+        </div>
+        <div class="project">
+          <div class="project-top">
+            <h3><a href="https://github.com/ezekielsiniishaya/Basketball-scoreboard">Basketball Scoreboard</a></h3>
+            <span class="tech">HTML · CSS · JS</span>
+          </div>
+          <p>Courtside scorekeeper with per-team scoring, revert, and reset. No build step, no dependencies.</p>
+        </div>
+        <div class="project">
+          <div class="project-top">
+            <h3>Wearable IMU Football Profiler</h3>
+            <span class="tech">Embedded C · nRF52840</span>
+          </div>
+          <p>Final-year project: a low-cost two-pod wearable IMU system that detects and quantifies sprints, changes of direction, jumps, and kicks for football training. Private repository while under academic review.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="plain">
+        <li>
+          <div class="role">Software development, Sproute</div>
+          <div class="when">Sports-talent marketplace · documentation-driven monorepo, TypeScript</div>
+        </li>
+        <li>
+          <div class="role">Freelance fintech backend development</div>
+          <div class="when">Authentication and verification, ledgers, payments, KYC integrations</div>
+        </li>
+        <li>
+          <div class="role">SIWES industrial training</div>
+          <div class="when">Medical equipment maintenance: dialysis machines, LINAC, compressors, oxygen systems</div>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Minna, Nigeria</span>
+      <span><a href="mailto:ezekielsiniishaya@gmail.com">ezekielsiniishaya@gmail.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
