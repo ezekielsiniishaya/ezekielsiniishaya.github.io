@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mozza - fintech app | Ezekiel Sini Ishaya</title>
+  <meta name="description" content="Case study: building the frontend and backend of a fintech mobile app at Mozza." />
+  <style>
+    :root {
+      --ink: #10100f;
+      --muted: #5c5c57;
+      --line: #e4e2dc;
+      --bg: #faf9f6;
+      --accent: #2f6b3f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 72px; }
+    .back { font: 13px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--muted); text-decoration: none; }
+    .back:hover { color: var(--ink); }
+    .eyebrow {
+      display: block; margin-top: 36px;
+      font: 500 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+    }
+    h1 { font-size: 36px; line-height: 1.12; letter-spacing: -0.02em; margin: 12px 0 10px; }
+    .lede { font-size: 19px; color: var(--muted); margin: 0 0 8px; }
+    .meta { font-size: 14px; color: var(--muted); margin: 0; }
+    h2 {
+      font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+      margin: 44px 0 14px;
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #efede7; padding: 1px 5px; border-radius: 4px; }
+    .note { border-left: 2px solid var(--accent); padding: 2px 0 2px 16px; color: var(--muted); margin: 24px 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 0; padding: 0; list-style: none; }
+    .tags li { margin: 0; font: 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; color: var(--muted); }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="./index.html">&larr; ezekielsiniishaya.github.io</a>
+
+    <span class="eyebrow">Case study · Private work</span>
+    <h1>Mozza - fintech mobile app</h1>
+    <p class="lede">Built the app frontend and backend for a Nigerian fintech product during a 2026 internship. Product design was handled separately.</p>
+    <p class="meta">Code is private (client work). This page describes the engineering; I can walk through the architecture in an interview.</p>
+
+    <h2>The product</h2>
+    <p>A consumer fintech app: onboarding with identity verification, a wallet with transfers, savings products, cards, notifications, and a back office for staff. The app shipped as an Android build and a web client; the admin side was a separate dashboard.</p>
+
+    <h2>What I built</h2>
+    <ul>
+      <li><strong>App frontend</strong> - React + Vite + TypeScript, wrapped for Android with Capacitor. Push notifications, local notifications, file handling, and face-based verification using on-device ML Kit / MediaPipe.</li>
+      <li><strong>App backend</strong> - Express + TypeScript on PostgreSQL via Prisma. JWT auth with refresh tokens, OTP and transaction PIN, KYC document submission and review, account and transaction models, savings plans and cycles, beneficiaries, notifications.</li>
+      <li><strong>Background worker</strong> - BullMQ queue worker running beside the API for asynchronous jobs (notifications, emails, provider callbacks) so request latency stays predictable.</li>
+      <li><strong>Admin side</strong> - contributed to the staff API (Express + Prisma, OTP-protected login, role-based access) and its React dashboard for reviewing users, KYC and operations.</li>
+    </ul>
+
+    <h2>Architecture at a glance</h2>
+    <ul>
+      <li>Clients (Android app / web) &rarr; REST API &rarr; PostgreSQL through Prisma; a separate worker process handles queued work.</li>
+      <li>Money movement is modelled as <strong>double-entry</strong>: accounts hold balance, every transaction writes paired ledger entries, so balances are always derivable and auditable rather than mutated in place.</li>
+      <li>Third-party integrations for payments, identity checks and messaging, with webhooks recorded before processing - the webhook log table makes retries idempotent and failures debuggable.</li>
+      <li>Admin actions go through their own API and dashboard, separate from the customer app.</li>
+      <li>End-to-end TypeScript, one pinned package manager (pnpm), environment-driven configuration, and a documented API collection.</li>
+    </ul>
+
+    <h2>What I took from it</h2>
+    <p>Fintech is mostly about correctness: modelling money properly, treating every external callback as untrusted and replayable, and keeping async work off the request path. It also taught me how much of backend quality is data modelling - the Prisma schema is the real design document.</p>
+
+    <ul class="tags">
+      <li>TypeScript</li><li>React</li><li>Vite</li><li>Capacitor</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li><li>BullMQ</li><li>JWT</li>
+    </ul>
+
+    <footer>
+      <a href="mailto:ezekielsiniishaya@gmail.com">ezekielsiniishaya@gmail.com</a> · <a href="https://github.com/ezekielsiniishaya">GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
