@@ -32,6 +32,8 @@
     nav { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 22px; font-size: 14px; }
     nav a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
     nav a:hover { border-color: var(--ink); }
+    .live { font: 500 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--accent); text-decoration: none; border: 1px solid currentColor; border-radius: 999px; padding: 3px 8px; vertical-align: 2px; }
+    .live:hover { background: var(--accent); color: var(--bg); }
     section { margin-top: 44px; }
     h2 {
       font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -75,6 +77,11 @@
       </nav>
     </header>
 
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm a mechatronics engineering student at FUT Minna, Nigeria, in my final year. My route into software went through machines - mechanical, then electronics, then embedded systems - and I kept the engineering habit: reason from physical intuition, check rather than assume. These days that means building web apps and backends with the same care I'd give a machine: understand the system first, then make it work reliably.</p>
+    </section>
+
     <section id="projects">
       <h2>Selected projects</h2>
       <div class="projects">
@@ -94,7 +101,7 @@
         </div>
         <div class="project">
           <div class="project-top">
-            <h3><a href="https://github.com/ezekielsiniishaya/Letora-PWA-Frontend">Letora</a></h3>
+            <h3><a href="https://github.com/ezekielsiniishaya/Letora-PWA-Frontend">Letora</a> <a class="live" href="https://letora-pwa-frontend.vercel.app">live ↗</a></h3>
             <span class="tech">React · Capacitor</span>
           </div>
           <p>Installable apartment-booking PWA with guest and host flows, document upload, and an Android build via Capacitor.</p>
@@ -108,7 +115,7 @@
         </div>
         <div class="project">
           <div class="project-top">
-            <h3><a href="https://github.com/ezekielsiniishaya/Basketball-scoreboard">Basketball Scoreboard</a></h3>
+            <h3><a href="https://github.com/ezekielsiniishaya/Basketball-scoreboard">Basketball Scoreboard</a> <a class="live" href="https://ezekielsiniishaya.github.io/Basketball-scoreboard/">live ↗</a></h3>
             <span class="tech">HTML · CSS · JS</span>
           </div>
           <p>Courtside scorekeeper with per-team scoring, revert, and reset. No build step, no dependencies.</p>
