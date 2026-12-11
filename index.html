@@ -3,182 +3,298 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
   <title>Ezekiel Sini Ishaya</title>
-  <meta name="description" content="Mechatronics engineering student at FUT Minna, Nigeria. Embedded systems and full-stack web development." />
+  <meta name="description" content="Ezekiel Sini Ishaya builds web apps and backends and leads engineering at Sproute." />
   <meta property="og:title" content="Ezekiel Sini Ishaya" />
-  <meta property="og:description" content="Mechatronics engineering student at FUT Minna. Embedded systems and full-stack web development." />
+  <meta property="og:description" content="I build web apps and backends. I lead engineering at Sproute." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ezekielsiniishaya.github.io/" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232f6b3f'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%23faf9f6' font-family='monospace'%3EE%3C/text%3E%3C/svg%3E" />
-  <style>
-    :root {
-      --ink: #10100f;
-      --muted: #5c5c57;
-      --line: #e4e2dc;
-      --bg: #faf9f6;
-      --accent: #2f6b3f;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
-    header { margin-bottom: 56px; }
-    .eyebrow {
-      font: 500 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
-    }
-    h1 { font-size: 40px; line-height: 1.1; letter-spacing: -0.02em; margin: 14px 0 12px; }
-    .tagline { font-size: 19px; color: var(--muted); margin: 0; max-width: 56ch; }
-    .status { font: 13px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--accent); margin: 14px 0 0; }
-    .status::before { content: "● "; }
-    nav { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 22px; font-size: 14px; }
-    nav a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
-    nav a:hover { border-color: var(--ink); }
-    .live { font: 500 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--accent); text-decoration: none; border: 1px solid currentColor; border-radius: 999px; padding: 3px 8px; vertical-align: 2px; }
-    .live:hover { background: var(--accent); color: var(--bg); }
-    section { margin-top: 44px; }
-    h2 {
-      font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
-      margin: 0 0 16px;
-    }
-    p { margin: 0 0 12px; max-width: 68ch; }
-    a { color: var(--ink); }
-    .projects { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
-    .project { background: var(--bg); padding: 18px 20px; }
-    .project-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-    .project h3 { margin: 0; font-size: 16px; font-weight: 600; }
-    .project h3 a { text-decoration: none; }
-    .project h3 a:hover { text-decoration: underline; }
-    .project .tech { font: 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--muted); white-space: nowrap; }
-    .project p { margin: 6px 0 0; font-size: 15px; color: var(--muted); }
-    ul.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
-    ul.plain li { padding-left: 0; }
-    .role { font-weight: 600; }
-    .when { color: var(--muted); font-size: 14px; }
-    footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-    footer a { color: var(--muted); }
-    @media (max-width: 560px) {
-      .wrap { padding-top: 36px; }
-      h1 { font-size: 31px; }
-      .project .tech { display: none; }
-    }
-  </style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232a4638'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%23eff7df' font-family='monospace'%3EE%3C/text%3E%3C/svg%3E" />
+  <script src="./theme.js"></script>
+  <link rel="stylesheet" href="./site.css" />
 </head>
-<body>
-  <div class="wrap">
-    <header>
-      <span class="eyebrow">Mechatronics · Software · Embedded</span>
-      <h1>Ezekiel Sini Ishaya</h1>
-      <p class="tagline">Mechatronics engineering student at FUT Minna, Nigeria. I build across the stack: embedded systems and sensors on one side, web software on the other.</p>
-      <p class="status">Open to software and embedded engineering roles</p>
-      <nav>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="monogram" href="#top" aria-label="Ezekiel Sini Ishaya, page top">ESI</a>
+      <nav class="section-nav" aria-label="Sections">
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
-        <a href="https://www.linkedin.com/in/ezekiel-ishaya-98979a282">LinkedIn</a>
-        <a href="./resume.html">Résumé</a>
-        <a href="https://github.com/ezekielsiniishaya">GitHub</a>
-        <a href="mailto:ezekielsiniishaya@gmail.com">Email</a>
+        <a href="#contact">Contact</a>
       </nav>
-    </header>
+      <label class="theme-control" hidden>
+        <span class="theme-icon" aria-hidden="true"></span>
+        <select data-theme-select aria-label="Color theme">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+    </div>
+  </header>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>I'm a mechatronics engineering student at FUT Minna, Nigeria, in my final year. My route into software went through machines - mechanical, then electronics, then embedded systems - and I kept the engineering habit: reason from physical intuition, check rather than assume. These days that means building web apps and backends with the same care I'd give a machine: understand the system first, then make it work reliably.</p>
+  <main id="main" class="container">
+    <div class="hero">
+      <h1>Ezekiel Sini Ishaya</h1>
+      <p class="tagline">I build web apps and backends, with a background in mechatronics.</p>
+      <div class="hero-portrait">
+        <picture>
+          <source type="image/webp"
+            srcset="./assets/portrait-192.webp 192w, ./assets/portrait-384.webp 384w, ./assets/portrait-576.webp 576w"
+            sizes="(max-width: 21rem) 132px, (max-width: 67rem) calc(13vw + 88px), 222px" />
+          <img src="./assets/portrait-fallback.jpg" width="384" height="384" alt="Portrait of Ezekiel Sini Ishaya" decoding="async" fetchpriority="high" />
+        </picture>
+      </div>
+      <nav class="hero-links" aria-label="Profile and résumé">
+        <a class="button" href="mailto:ezekielsiniishaya@gmail.com"><svg class="action-icon" aria-hidden="true" focusable="false"><use href="./assets/icons.svg#mail"></use></svg> Email</a>
+        <a class="button" href="https://github.com/ezekielsiniishaya"><svg class="action-icon" aria-hidden="true" focusable="false"><use href="./assets/icons.svg#github"></use></svg> GitHub</a>
+        <a class="button" href="https://www.linkedin.com/in/ezekiel-ishaya-98979a282"><svg class="action-icon" aria-hidden="true" focusable="false"><use href="./assets/icons.svg#linkedin"></use></svg> LinkedIn</a>
+        <a class="button button-primary" href="./resume.html"><svg class="action-icon" aria-hidden="true" focusable="false"><use href="./assets/icons.svg#document"></use></svg> Résumé</a>
+      </nav>
+      <p class="availability">Open to software engineering roles</p>
+    </div>
+
+    <section class="portfolio-section" id="projects" aria-labelledby="projects-heading">
+      <h2 class="section-heading" id="projects-heading">Projects</h2>
+      <div class="project-grid">
+        <article class="project-card project-featured" aria-labelledby="sproute">
+          <div class="project-body">
+            <div class="project-heading">
+              <h3 id="sproute">Sproute</h3>
+              <p class="status">In development</p>
+            </div>
+            <p class="project-role">CTO and Co-founder</p>
+            <p class="project-purpose">I’m building a platform connecting sports academies, athletes and scouts, starting with football in Africa.</p>
+            <p class="project-tools">TypeScript · Figma</p>
+            <div class="project-links">
+              <a href="./sproute.html">Case study <span aria-hidden="true">→</span></a>
+              <a href="https://sproute.africa/">Public site <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <figure class="project-media">
+            <img src="./assets/sproute-public-site.webp" width="960" height="340" alt="Sproute's public homepage with its headline over a football pitch" loading="lazy" />
+          </figure>
+        </article>
+        <article class="project-card" aria-labelledby="mozza">
+          <div class="project-body">
+            <div class="project-heading">
+              <h3 id="mozza">Mozza</h3>
+              <p class="status">Shipped</p>
+            </div>
+            <p class="project-role">Freelance Developer</p>
+            <p class="project-purpose">I built and tested the frontend and backend of a fintech app for transfers, savings, cards, and identity verification.</p>
+            <p class="project-tools">React · Capacitor · Express · Prisma</p>
+            <div class="project-links">
+              <a href="./mozza.html">Case study <span aria-hidden="true">→</span></a>
+              <a href="https://www.mozza.ng/">Product site <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <figure class="project-media project-media-portrait project-media-mozza">
+            <img src="./assets/mozza-app.webp" width="564" height="583" alt="The bill payments screen in Mozza's public app preview" loading="lazy" />
+          </figure>
+        </article>
+        <article class="project-card" aria-labelledby="letora">
+          <div class="project-body">
+            <div class="project-heading">
+              <h3 id="letora">Letora</h3>
+              <p class="status">Frontend demo</p>
+            </div>
+            <p class="project-role">Solo Developer</p>
+            <p class="project-purpose">I built an installable apartment-booking app with guest and host flows and an Android build via Capacitor.</p>
+            <p class="project-tools">React · Tailwind CSS · Capacitor</p>
+            <div class="project-links">
+              <a href="https://letora-pwa-frontend.vercel.app/">View demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/ezekielsiniishaya/Letora-PWA-Frontend">Source code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+            <figure class="project-media project-media-portrait project-media-letora">
+              <img src="./assets/letora-onboarding.webp" width="415" height="435" alt="Letora's welcome screen for hosts" loading="lazy" />
+            </figure>
+        </article>
+        <article class="project-card" aria-labelledby="rentify">
+          <div class="project-body">
+            <div class="project-heading">
+              <h3 id="rentify">Rentify</h3>
+              <p class="status">Frontend demo</p>
+            </div>
+            <p class="project-role">Lead Developer</p>
+            <p class="project-purpose">I led development and wrote most of the frontend and backend for a lodge booking platform for students and landlords.</p>
+            <p class="project-tools">JavaScript · Tailwind CSS · Express · Supabase</p>
+            <div class="project-links">
+              <a href="https://ezekielsiniishaya.github.io/Rentify-Frontend/">View demo <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/ezekielsiniishaya/Rentify-Backend">Backend code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <figure class="project-media project-media-portrait project-media-rentify">
+            <img src="./assets/rentify-frontend.webp" width="415" height="780" alt="Rentify's public frontend with search tabs for renting and buying" loading="lazy" />
+          </figure>
+        </article>
+      </div>
+
+      <details class="more-projects">
+        <summary>More projects</summary>
+        <div class="project-grid more-projects-grid">
+          <article class="project-card" aria-labelledby="stc">
+            <div class="project-body">
+              <div class="project-heading">
+                <h3 id="stc">STC timer board</h3>
+                <p class="status">Tested on hardware</p>
+              </div>
+              <p class="project-role">Firmware developer</p>
+              <p class="project-purpose">I mapped the display and button of a salvaged timer board and wrote firmware for it.</p>
+              <p class="project-tools">STC12C5202AD · Embedded C · STC-ISP</p>
+              <div class="project-links">
+                <a href="./stc.html">Firmware notes <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+            <dl class="project-test">
+              <dt>Verified on the board</dt>
+              <dd>Press to count up. Hold for about five seconds to switch to alphabet mode.</dd>
+            </dl>
+          </article>
+          <article class="project-card" aria-labelledby="next-lms">
+            <div class="project-body">
+              <div class="project-heading">
+                <h3 id="next-lms">Next LMS</h3>
+                <p class="status">Source available</p>
+              </div>
+              <p class="project-role">UI/UX Contributor</p>
+              <p class="project-purpose">I helped design the interface for a school group project with dashboards for students, lecturers, and admins.</p>
+              <p class="project-tools">Next.js · Prisma · PostgreSQL</p>
+              <div class="project-links">
+                <a href="https://github.com/ezekielsiniishaya/Next-LMS">Source code <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card" aria-labelledby="sj">
+            <div class="project-body">
+              <div class="project-heading">
+                <h3 id="sj">SJ Hackathon</h3>
+                <p class="status">Frontend demo</p>
+              </div>
+              <p class="project-role">Full-Stack Developer</p>
+              <p class="project-purpose">I handled research, design, frontend, and backend for ConnectSphere, a social platform built at the Social Justice Hackathon.</p>
+              <p class="project-tools">Express · MongoDB</p>
+              <div class="project-links">
+                <a href="https://ezekielsiniishaya.github.io/SJ_Hackathon/">View demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+              <figure class="project-media">
+                <img src="./assets/sj-hackathon-demo.webp" width="800" height="495" alt="ConnectSphere homepage from the Social Justice Hackathon demo" loading="lazy" />
+              </figure>
+          </article>
+          <article class="project-card" aria-labelledby="wearable">
+            <div class="project-body">
+              <div class="project-heading">
+                <h3 id="wearable">Wearable IMU Football Profiler</h3>
+                <p class="status">Research and analysis</p>
+              </div>
+              <p class="project-role">Final-year project</p>
+              <p class="project-purpose">I’m researching how to interpret wearable sensor data during fast, unpredictable football movements.</p>
+              <p class="project-tools">Research areas · IMU sensors · movement thresholds · lightweight machine learning</p>
+              <p class="project-note">I’m exploring whether a small model on a phone can help interpret the sensor readings. I hope to develop it into a product.</p>
+              <div class="project-links">
+                <a href="./resume.html#wearable-project">Résumé project entry <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </details>
     </section>
 
-    <section id="tools">
-      <h2>Tools</h2>
-      <p>TypeScript, React, Next.js, Express, Django, Prisma, PostgreSQL, MongoDB, Tailwind CSS, Capacitor, Python, C, Git, pnpm.</p>
-      <p>Embedded: nRF52840, MPU-6050/6500 IMU, microSD logging, sensor prototyping.</p>
+    <section class="portfolio-section" id="experience" aria-labelledby="experience-heading">
+      <h2 class="section-heading" id="experience-heading">Experience</h2>
+      <ul class="experience-list">
+        <li class="experience-row">
+          <p class="organization">Sproute</p>
+          <div>
+            <h3>CTO and Co-founder</h3>
+            <p>I refine the idea, decide what to build first, and lead documentation, Figma design, and development. <a href="./sproute.html">Read the case study</a>.</p>
+          </div>
+        </li>
+        <li class="experience-row">
+          <p class="organization">Mozza <span>2026</span></p>
+          <div>
+            <h3>Freelance Developer</h3>
+            <p>I planned, built, and tested the customer app frontend and backend. <a href="./mozza.html">Read the case study</a>.</p>
+          </div>
+        </li>
+        <li class="experience-row">
+          <p class="organization">National Hospital Abuja <span>2026</span></p>
+          <div>
+            <h3>SIWES industrial training</h3>
+            <p>I helped diagnose and maintain medical equipment in the Biomedical Engineering department. The placement made me take electronics and embedded systems more seriously.</p>
+          </div>
+        </li>
+        <li class="experience-row">
+          <p class="organization">Needlepoint Technologies</p>
+          <div>
+            <h3>Founder and Lead Technician</h3>
+            <p>I repair and maintain manual sewing machines and industrial straight-stitch, overlock, and coverstitch machines for fashion designers. I check timing, needle alignment, and fabric feed to track down faults. I also assemble and set up new machines.</p>
+          </div>
+        </li>
+      </ul>
     </section>
 
-    <section id="projects">
-      <h2>Selected projects</h2>
-      <div class="projects">
-        <div class="project">
-          <div class="project-top">
-            <h3><a href="./mozza.html">Mozza</a> <a class="live" href="https://www.mozza.ng">live ↗</a></h3>
-            <span class="tech">React · Express · Prisma</span>
-          </div>
-          <p>Fintech mobile app for a Nigerian startup: wallet, transfers, savings, cards, KYC. Built the app frontend and backend. <a href="./mozza.html">Case study &rarr;</a></p>
+    <section class="portfolio-section" id="skills" aria-labelledby="skills-heading">
+      <h2 class="section-heading" id="skills-heading">Skills</h2>
+      <p class="section-intro">I came to software through mechanical engineering, electronics, and mechatronics. I approach a bug the way I diagnose a sewing machine. I check what’s happening, find the cause, and fix it.</p>
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Frontend and mobile</h3>
+          <p>TypeScript, React, Next.js, Tailwind CSS, Capacitor</p>
         </div>
-        <div class="project">
-          <div class="project-top">
-            <h3><a href="https://github.com/ezekielsiniishaya/Rentify-Backend">Rentify</a> <a class="live" href="https://ezekielsiniishaya.github.io/Rentify-Frontend/">live ↗</a></h3>
-            <span class="tech">Express · Supabase</span>
-          </div>
-          <p>Full-stack lodge booking platform for students and landlords: listings, bookings, and dashboards for both sides.</p>
+        <div class="info-card">
+          <h3>Backend and databases</h3>
+          <p>Express, Django, Python, Prisma, PostgreSQL, MongoDB</p>
         </div>
-        <div class="project">
-          <div class="project-top">
-            <h3><a href="https://github.com/ezekielsiniishaya/Letora-PWA-Frontend">Letora</a> <a class="live" href="https://letora-pwa-frontend.vercel.app">live ↗</a></h3>
-            <span class="tech">React · Capacitor</span>
-          </div>
-          <p>Installable apartment-booking PWA with guest and host flows, document upload, and an Android build via Capacitor.</p>
+        <div class="info-card">
+          <h3>Embedded systems</h3>
+          <p>Embedded C, microcontrollers, seven-segment displays, sensor prototyping</p>
         </div>
-        <div class="project">
-          <div class="project-top">
-            <h3><a href="https://github.com/ezekielsiniishaya/Next-LMS">Next LMS</a></h3>
-            <span class="tech">Next.js · Prisma</span>
-          </div>
-          <p>Learning management system with role-based dashboards for students, lecturers, and admins: courses, grades, assignments, and messaging.</p>
-        </div>
-        <div class="project">
-          <div class="project-top">
-            <h3><a href="https://github.com/ezekielsiniishaya/SJ_Hackathon">SJ Hackathon</a> <a class="live" href="https://ezekielsiniishaya.github.io/SJ_Hackathon/">demo ↗</a></h3>
-            <span class="tech">Express · MongoDB</span>
-          </div>
-          <p>Social platform built at the Social Justice Hackathon: JWT auth, posts, comments, notifications, and user profiles.</p>
-        </div>
-        <div class="project">
-          <div class="project-top">
-            <h3>Wearable IMU Football Profiler</h3>
-            <span class="tech">Embedded C · nRF52840</span>
-          </div>
-          <p>Final-year project: a low-cost two-pod wearable IMU system that detects and quantifies sprints, changes of direction, jumps, and kicks for football training. Private repository while under academic review.</p>
+        <div class="info-card">
+          <h3>Developer tools</h3>
+          <p>VS Code, Postman, Git, pnpm, Figma</p>
+          <p class="tool-detail">AI coding tools · VS Code agents, OpenCode, and Codex</p>
         </div>
       </div>
     </section>
 
-    <section id="experience">
-      <h2>Experience</h2>
-      <ul class="plain">
-        <li>
-          <div class="role">Software development, Sproute</div>
-          <div class="when">Sports-talent marketplace · documentation-driven monorepo, TypeScript</div>
-        </li>
-        <li>
-          <div class="role">App development internship, Mozza</div>
-          <div class="when">Fintech platform · built the app frontend and backend (2026) · <a href="./mozza.html">case study</a></div>
-        </li>
-        <li>
-          <div class="role">SIWES industrial training, National Hospital Abuja</div>
-          <div class="when">Biomedical Engineering department (2026) · medical equipment maintenance: dialysis machines, LINAC, oxygen plant, compressors, patient monitors, hospital beds</div>
-        </li>
-      </ul>
+    <section class="portfolio-section" id="education" aria-labelledby="education-heading">
+      <h2 class="section-heading" id="education-heading">Education and certifications</h2>
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>B.Eng. Mechatronics Engineering</h3>
+          <p>Federal University of Technology, Minna</p>
+          <p>Final year · Expected 2027</p>
+        </div>
+        <div class="info-card">
+          <h3>Certifications</h3>
+          <ul class="certifications">
+            <li>PLP Academy (Web Development, 2024)</li>
+            <li>3MTT (2025)</li>
+            <li>Universal AI (MIT) · 7 of 20 modules completed</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <section id="education">
-      <h2>Education</h2>
-      <ul class="plain">
-        <li>
-          <div class="role">B.Eng Mechatronics Engineering, Federal University of Technology, Minna</div>
-          <div class="when">Final year (500 level) · Nigeria</div>
-          <div class="when">Certifications: PLP Academy (Web Development, 2024) · 3MTT (2025) · Universal AI (MIT)</div>
-        </li>
-      </ul>
+    <section class="portfolio-section" id="contact" aria-labelledby="contact-heading">
+      <h2 class="section-heading" id="contact-heading">Contact</h2>
+      <div class="info-card contact-panel">
+        <div class="contact-primary">
+          <p class="contact-location">Minna, Nigeria</p>
+          <a class="button contact-chat" href="https://wa.me/2349060434091"><svg class="action-icon" aria-hidden="true" focusable="false"><use href="./assets/icons.svg#whatsapp"></use></svg> Chat on WhatsApp</a>
+        </div>
+        <ul class="contact-methods">
+          <li><a href="mailto:ezekielsiniishaya@gmail.com"><svg class="action-icon" aria-hidden="true" focusable="false"><use href="./assets/icons.svg#mail"></use></svg> <span>ezekielsiniishaya@gmail.com</span></a></li>
+          <li><a href="tel:+2349060434091" aria-label="Call +234 906 043 4091"><svg class="action-icon" aria-hidden="true" focusable="false"><use href="./assets/icons.svg#phone"></use></svg> <span>+234 906 043 4091</span></a></li>
+          <li><a href="tel:+2348073139993" aria-label="Call +234 807 313 9993"><svg class="action-icon" aria-hidden="true" focusable="false"><use href="./assets/icons.svg#phone"></use></svg> <span>+234 807 313 9993</span></a></li>
+        </ul>
+      </div>
     </section>
-
-    <footer>
-      <span>Minna, Nigeria</span>
-      <span><a href="mailto:ezekielsiniishaya@gmail.com">ezekielsiniishaya@gmail.com</a></span>
-    </footer>
-  </div>
+  </main>
 </body>
 </html>

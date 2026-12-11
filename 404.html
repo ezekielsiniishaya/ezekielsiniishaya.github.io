@@ -3,21 +3,32 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
   <title>Page not found | Ezekiel Sini Ishaya</title>
-  <style>
-    body { margin: 0; background: #faf9f6; color: #10100f; font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
-    .wrap { max-width: 640px; margin: 0 auto; padding: 96px 24px; }
-    .code { font: 500 12px/1 ui-monospace, Menlo, Consolas, monospace; letter-spacing: .14em; text-transform: uppercase; color: #2f6b3f; }
-    h1 { font-size: 34px; letter-spacing: -0.02em; margin: 14px 0 10px; }
-    p { color: #5c5c57; }
-    a { color: #10100f; }
-  </style>
+  <meta name="description" content="Return to the portfolio of Ezekiel Sini Ishaya." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232a4638'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%23eff7df' font-family='monospace'%3EE%3C/text%3E%3C/svg%3E" />
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/site.css" />
 </head>
 <body>
-  <div class="wrap">
-    <span class="code">404</span>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="back-link" href="/"><span aria-hidden="true">←&nbsp;</span> Portfolio</a>
+      <label class="theme-control" hidden>
+        <span class="theme-icon" aria-hidden="true"></span>
+        <select data-theme-select aria-label="Color theme">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main id="main" class="document">
     <h1>Page not found</h1>
-    <p>That page doesn't exist (yet). Head back to <a href="./index.html">the homepage</a>.</p>
-  </div>
+    <p class="lede">That page doesn't exist. Head back to <a href="/">the homepage</a>.</p>
+  </main>
 </body>
 </html>

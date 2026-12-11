@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>STC timer board | Ezekiel Sini Ishaya</title>
+  <meta name="description" content="What I learned mapping the display and button of a salvaged timer board." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232a4638'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%23eff7df' font-family='monospace'%3EE%3C/text%3E%3C/svg%3E" />
+  <script src="./theme.js"></script>
+  <link rel="stylesheet" href="./site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="back-link" href="./index.html#projects"><span aria-hidden="true">←&nbsp;</span> All projects</a>
+      <label class="theme-control" hidden>
+        <span class="theme-icon" aria-hidden="true"></span>
+        <select data-theme-select aria-label="Color theme">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main id="main" class="document">
+    <h1>STC timer board</h1>
+    <p class="lede">I mapped the display and button of a salvaged timer board and wrote firmware for it.</p>
+
+    <h2>What I found</h2>
+    <p>I picked up a module with a screen and a button in the workshop and wanted to know what it did. I found out it was a phototherapy light timer with a reprogrammable microcontroller.</p>
+
+    <h2>How I mapped the pins</h2>
+    <p>An AI tool gave me a pin-finding program. I ran it repeatedly and wrote the results down by hand. To make sense of them, I went back to learn how seven-segment displays work and how multiplexing lets me control each digit. Then I could map the display and button to the microcontroller pins.</p>
+
+    <h2>What works on the board</h2>
+    <p>The display starts at 0. Each press counts up, and holding the button for about five seconds switches to alphabet mode. I can read letters such as A, B, C, and D on the display. I’d like to add more features to it.</p>
+
+    <h2>Tools</h2>
+    <p>STC12C5202AD, Embedded C, STC-ISP</p>
+  </main>
+</body>
+</html>
